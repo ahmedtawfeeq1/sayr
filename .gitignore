@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local design/source assets (not for redistribution — includes full Thmanyah typeface)
+/_assets/
+
+# Local design handoff folder — large (19MB+) PDFs, zips, PNG previews kept on disk only
+/duniawadin_design_system/
+
+# Claude Code per-project artifacts (preview launch config, etc.)
+/.claude/
